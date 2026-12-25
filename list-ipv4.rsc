@@ -1,4 +1,4 @@
-#Last update: 2026-12-24 03:37:28 UTC
+#Last update: 2026-12-25 03:18:44 UTC
 /ip firewall address-list remove [/ip firewall address-list find list=NoNAT]
 /ip firewall address-list
 :do { add address=10.0.0.0/8 list=NoNAT} on-error={}
@@ -746,7 +746,6 @@
 :do { add address=185.88.176.0/22 list=NoNAT} on-error={}
 :do { add address=185.88.252.0/22 list=NoNAT} on-error={}
 :do { add address=185.88.48.0/22 list=NoNAT} on-error={}
-:do { add address=185.89.112.0/22 list=NoNAT} on-error={}
 :do { add address=185.89.22.0/24 list=NoNAT} on-error={}
 :do { add address=185.92.4.0/22 list=NoNAT} on-error={}
 :do { add address=185.92.40.0/22 list=NoNAT} on-error={}
