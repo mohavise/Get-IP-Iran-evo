@@ -1,4 +1,4 @@
-#Last update: 2026-12-25 03:18:44 UTC
+#Last update: 2026-12-26 03:16:10 UTC
 /ip firewall address-list remove [/ip firewall address-list find list=NoNAT]
 /ip firewall address-list
 :do { add address=10.0.0.0/8 list=NoNAT} on-error={}
