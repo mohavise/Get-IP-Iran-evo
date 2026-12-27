@@ -1,4 +1,4 @@
-#Last update: 2026-12-26 03:16:10 UTC
+#Last update: 2026-12-27 02:44:57 UTC
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=IRv6]
 /ipv6 firewall address-list
 :do { add address=2001:678:b0::/46 list=IRv6} on-error={}
